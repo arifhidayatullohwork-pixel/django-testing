@@ -74,8 +74,12 @@ WSGI_APPLICATION = 'mysite.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': 'django_db',      # Harus sama dengan setup Docker MySQL tadi
+        'USER': 'admin',          # Harus sama
+        'PASSWORD': 'admin123',   # Harus sama
+        'HOST': '192.168.80.250', # IP Server Ubuntu kamu
+        'PORT': '3306',
     }
 }
 
